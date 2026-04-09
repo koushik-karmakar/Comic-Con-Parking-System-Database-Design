@@ -6,7 +6,7 @@ Database design assignment for Web Dev Cohort 2026.
 
 ## ER Diagram
 
-![Comic-Con Parking System ER Diagram](https://res.cloudinary.com/db7qmdfr2/image/upload/v1775755398/diagram-export-4-9-2026-10_52_17-PM_mohcsj.png)
+![Comic-Con Parking System ER Diagram](https://res.cloudinary.com/db7qmdfr2/image/upload/v1775756100/diagram-export-4-9-2026-10_52_17-PM_zvkuzn.png)
 
 ---
 

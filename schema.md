@@ -1,3 +1,5 @@
+## Eraser Diagram Code
+```
 vehicles [icon: truck, color: blue] {
   id                int         pk
   license_plate     varchar(20) unique
@@ -154,3 +156,4 @@ payment_records.session_id               - parking_sessions.id
 spot_availability_log.spot_id            > parking_spots.id
 spot_availability_log.session_id         > parking_sessions.id
 staff.zone_id                            > parking_zones.id
+```
